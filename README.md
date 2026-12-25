@@ -70,6 +70,6 @@ Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Dataset]. UCI Machine
 
 ## Author
 
-**Ayda Fateh Azam** · [GitHub](https://github.com/aydafateh)
+**َAmin Nazirimoghaddam** · [GitHub](https://github.com/aydafateh)
 
 The code is released under the MIT License.
