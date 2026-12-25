@@ -39,7 +39,7 @@ See the end of the notebook for the full list.
 Tested with Python 3.12.
 
 ```bash
-git clone https://github.com/aydafateh/bank-marketing-prediction.git
+git clone https://github.com/AminNaziri/bank-marketing-prediction.git
 cd bank-marketing-prediction
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
