@@ -39,8 +39,8 @@ See the end of the notebook for the full list.
 Tested with Python 3.12.
 
 ```bash
-git clone https://github.com/AminNaziri/bank-marketing-prediction.git
-cd bank-marketing-prediction
+git clone https://github.com/AminNaziri/bank-marketing-ml.git
+cd bank-marketing-ml
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
